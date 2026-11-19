@@ -1,5 +1,3 @@
-## AI Provider ElevenLabs
-
 Turn written text into spoken audio or transcribe recordings in Backdrop with ElevenLabs. Set a default voice or choose a voice for an individual request.
 
 ## Set up Backdrop
